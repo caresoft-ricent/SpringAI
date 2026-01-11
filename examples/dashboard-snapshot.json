@@ -1,0 +1,71 @@
+{
+  "boardId": "board_001",
+  "generatedAt": "2026-01-08T09:30:00Z",
+  "metricDefsVersion": "v2026-01-01",
+  "filters": {
+    "region": "ALL",
+    "channel": "ALL",
+    "timeRange": {
+      "start": "2026-01-01",
+      "end": "2026-01-07",
+      "timezone": "Asia/Shanghai"
+    }
+  },
+  "kpis": [
+    {
+      "metricId": "gmv",
+      "name": "GMV",
+      "value": 1234567.89,
+      "unit": "CNY",
+      "change": {"type": "WoW", "value": 0.12, "unit": "ratio", "referenceLabel": "上周"},
+      "note": "大促后自然回落中"
+    },
+    {
+      "metricId": "orders",
+      "name": "订单数",
+      "value": 45678,
+      "unit": "单",
+      "change": {"type": "WoW", "value": -0.03, "unit": "ratio", "referenceLabel": "上周"},
+      "note": "部分渠道转化下降"
+    },
+    {
+      "metricId": "refundRate",
+      "name": "退款率",
+      "value": 0.021,
+      "unit": "%",
+      "change": {"type": "WoW", "value": 0.004, "unit": "pp", "referenceLabel": "上周"},
+      "note": "售后工单上升"
+    }
+  ],
+  "trends": [
+    {
+      "metricId": "gmv",
+      "name": "GMV 趋势",
+      "unit": "CNY",
+      "points": [
+        {"ts": "2026-01-01", "value": 120000},
+        {"ts": "2026-01-02", "value": 150000},
+        {"ts": "2026-01-03", "value": 180000},
+        {"ts": "2026-01-04", "value": 210000},
+        {"ts": "2026-01-05", "value": 190000},
+        {"ts": "2026-01-06", "value": 175000},
+        {"ts": "2026-01-07", "value": 170000}
+      ]
+    }
+  ],
+  "breakdowns": [
+    {
+      "metricId": "gmv",
+      "dimension": "channel",
+      "unit": "ratio",
+      "buckets": [
+        {"key": "自然流量", "value": 0.42},
+        {"key": "投放", "value": 0.35},
+        {"key": "私域", "value": 0.23}
+      ]
+    }
+  ],
+  "extra": {
+    "notes": "该快照为前端聚合后的渲染结果，仅用于 AI 解读。"
+  }
+}
